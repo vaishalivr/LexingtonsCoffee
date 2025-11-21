@@ -51,7 +51,6 @@ function draw() {
   } else if (!generating) {
     background(255);
     fill(60);
-    //text('Choose a roast and click Generate', width / 2, height / 2);
   }
 }
 
